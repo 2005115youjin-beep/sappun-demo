@@ -1,0 +1,5 @@
+streamlit>=1.39
+numpy
+scipy
+soundfile
+ai-edge-litert
